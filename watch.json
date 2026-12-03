@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-04T05:35:38+09:00",
+ "generated_at": "2026-12-04T06:01:18+09:00",
  "alerts": [],
  "filings": [],
  "rules": [
@@ -43,5 +43,10 @@
    "rule": "엔 캐리 청산 본격화 (엔·닛케이 동시 급변은 Gate가 자동 판정)"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "src": "news:boj-carry",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%EC%97%94%EC%BA%90%EB%A6%AC%20%EC%B2%A"
+  }
+ ]
 }
