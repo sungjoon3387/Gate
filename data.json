@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-05T11:31:24+09:00",
- "generated_at_label": "2026-12-05 11:31 KST",
+ "generated_at": "2026-12-05T11:55:25+09:00",
+ "generated_at_label": "2026-12-05 11:55 KST",
  "sector_ceiling": 35.0,
  "sources": {
   "QQQ": "yahoo",
@@ -1118,17 +1118,17 @@
    "name": "달러지수",
    "kind": "macro",
    "source": "yahoo",
-   "price": 104.945,
+   "price": 104.898,
    "prev_close": 105.04,
-   "day_pct": -0.09,
+   "day_pct": -0.14,
    "last_trade_date": "2026-12-04",
    "high52": 105.04,
    "low52": 96.22,
-   "drawdown_pct": -0.09,
-   "ma20": 103.7013,
-   "ma200": 100.3339,
-   "ma200_gap_pct": 4.6,
-   "rsi14": 70.9,
+   "drawdown_pct": -0.14,
+   "ma20": 103.6989,
+   "ma200": 100.3337,
+   "ma200_gap_pct": 4.55,
+   "rsi14": 70.0,
    "spark": [
     99.12,
     99.46,
@@ -1189,9 +1189,9 @@
     104.72,
     104.84,
     105.04,
-    104.945
+    104.898
    ],
-   "chg60_pct": 5.91,
+   "chg60_pct": 5.86,
    "unit": "",
    "src_tried": [
     "stooq: stooq: 데이터 부족 (0건)"
