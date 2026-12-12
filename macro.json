@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-12T19:36:21+09:00",
+ "generated_at": "2026-12-12T20:12:01+09:00",
  "indicators": {
   "ust2": {
    "id": "DGS2",
@@ -242,62 +242,16 @@
   }
  ],
  "changes": {
-  "moves": [
-   {
-    "k": "n225",
-    "label": "닛케이225",
-    "from": 59814.04,
-    "to": 57564.61,
-    "delta": -2249.43,
-    "unit": ""
-   },
-   {
-    "k": "ffr",
-    "label": "미 정책금리 상단",
-    "from": 4.0,
-    "to": 4.25,
-    "delta": 0.25,
-    "unit": "%"
-   },
-   {
-    "k": "copper",
-    "label": "구리",
-    "from": 5.52,
-    "to": 5.39,
-    "delta": -0.13,
-    "unit": ""
-   },
-   {
-    "k": "hy",
-    "label": "하이일드 스프레드",
-    "from": 3.65,
-    "to": 3.76,
-    "delta": 0.11,
-    "unit": "%"
-   }
-  ],
-  "flips": [
-   {
-    "id": "policy",
-    "title": "연준이 실제로 한 일",
-    "from": "동결",
-    "to": "인상 확정"
-   },
-   {
-    "id": "fx",
-    "title": "연준 → 달러 → 원화 → 내 원화환산 수익률",
-    "from": "원화 강세 — 원화환산 수익률에 역풍",
-    "to": "중립"
-   }
-  ],
+  "moves": [],
+  "flips": [],
   "records": [],
   "streak": {
-   "policy": 1,
-   "curve": 3,
-   "capex": 16,
-   "oil": 21,
-   "japan": 59,
-   "fx": 1
+   "policy": 2,
+   "curve": 4,
+   "capex": 17,
+   "oil": 22,
+   "japan": 60,
+   "fx": 2
   }
  },
  "errors": []
