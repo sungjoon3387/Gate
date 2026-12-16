@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-16T18:14:26+09:00",
+ "generated_at": "2026-12-16T18:30:54+09:00",
  "alerts": [
   {
    "id": "boj-carry",
@@ -7,10 +7,10 @@
     "QQQ"
    ],
    "rule": "엔 캐리 청산 본격화 (엔·닛케이 동시 급변은 Gate가 자동 판정)",
-   "title": "19년 만에 가장 싼 엔화, 담을까… \"3~6개월에 나눠 사라\" [PB의 머니 레시피] - 부산파이낸셜뉴스",
-   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTE9Nd3E5SC1oVEQtTEZlZUdZUEYtOExELWJDZDl2dWk2WmdFZHRYSHBncl9qc3Zqb25OYXNzNkFmckhxQkRLVkU3NlFnRnhPQ1dPT1JfV05Xd3ZEdEFh?oc=5",
+   "title": "19년 만에 가장 싼 엔화, 담을까… \"3~6개월에 나눠 사라\" [PB의 머니 레시피] - 파이낸셜뉴스",
+   "url": "https://news.google.com/rss/articles/CBMiWkFVX3lxTE1WOFM4MUktd1pYM2UwcWhiNVhBQ2RGRTR3elpyMExpVHc2b3I0TVpnb2lYNkxBMXZlWVhnd2RFX09MZWQtcHE4RGhGS01uNEc0Z2VUdGJmNjNKZw?oc=5",
    "date": "2026-12-14",
-   "source": "부산파이낸셜뉴스"
+   "source": "파이낸셜뉴스"
   }
  ],
  "filings": [],
@@ -55,5 +55,10 @@
    "rule": "엔 캐리 청산 본격화 (엔·닛케이 동시 급변은 Gate가 자동 판정)"
   }
  ],
- "errors": []
+ "errors": [
+  {
+   "src": "news:trade-stop",
+   "error": "429 Client Error: Too Many Requests for url: https://news.google.com/rss/search?q=%ED%8A%B8%EB%9F%BC%ED%94%84%20%EB%AC%B"
+  }
+ ]
 }
