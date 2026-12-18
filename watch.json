@@ -1,6 +1,40 @@
 {
- "generated_at": "2026-12-18T08:41:29+09:00",
+ "generated_at": "2026-12-19T08:45:39+09:00",
  "alerts": [
+  {
+   "id": "dc-capex",
+   "syms": [
+    "ETN",
+    "GEV"
+   ],
+   "rule": "하이퍼스케일러가 데이터센터 투자 축소·연기를 공식화",
+   "title": "AI 데이터센터에 돈줄 죄는 월가… 치솟는 조달 비용에 투자 제동 - 뉴스핌",
+   "url": "https://news.google.com/rss/articles/CBMiXEFVX3lxTFA4bUVfVHg3WG1Bb0ZpODd3ZTNKeEVhbjAwUTc4aW5fRkN0UlZZSW1IY244Rkd1NGQ2U0NFZFl4a3pPRzlfZUk4WnA1ZVB3eVdYWHdrRmdJaEY2cFhB?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴스핌"
+  },
+  {
+   "id": "boj-carry",
+   "syms": [
+    "QQQ"
+   ],
+   "rule": "엔 캐리 청산 본격화 (엔·닛케이 동시 급변은 Gate가 자동 판정)",
+   "title": "\"日 31년 만의 최고 금리…美 고금리·동시 긴축에 엔캐리 청산 가능성 제한적\" - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE1tdVVoRGRyLXJRbHlTSDJPVDEyLV9MMUJnanNmWUhRNWJCOVl0dlhTZy1nN3Mxb2FvN3Fta3pvV3ZtMEZnQW9CYlFJWmpSckt1TVU2VTdkZ3Fmemg4MkliedIBeEFVX3lxTE0yVkxzejVqcE0xbU1jclMyaEU0aDJKQTQ3STVUT3pOYTlGeS1nRmRCUlRiQ1ZObHhaOHZDSU1OQl9vdV9taDBvYnVuZDlqLTJ2TF9rOHpxUjVQZnhtVXpCYmEyVVpUekZ5RWc0Q0N5Um1BNi1CUkdRaw?oc=5",
+   "date": "2026-12-18",
+   "source": "뉴시스"
+  },
+  {
+   "id": "boj-carry",
+   "syms": [
+    "QQQ"
+   ],
+   "rule": "엔 캐리 청산 본격화 (엔·닛케이 동시 급변은 Gate가 자동 판정)",
+   "title": "예고된 긴축에 매파 연준…엔저 속 대규모 ‘엔캐리 청산’은 피해 [글로벌왓] - 서울경제",
+   "url": "https://news.google.com/rss/articles/CBMiUkFVX3lxTE5pR2lkVjRFY0t1bnROWXI1dm9mR0hRVHpuMFhsYXZRUVNteURGS05FUEs0cDAyNkh2dWVTQTBHS200WHFNVmNzRk1JRGhiQlc5Q1HSAVNBVV95cUxNWWZmR1lOeGh5bFB2QU44dk9kVW4wZTVXTXR3REllc1Axb3NfTVVUUS10UE1fQXhHSUVSRF9vU1cxNThnbUp3WHBMSFd6OC1BelQtQQ?oc=5",
+   "date": "2026-12-18",
+   "source": "서울경제"
+  },
   {
    "id": "boj-carry",
    "syms": [
