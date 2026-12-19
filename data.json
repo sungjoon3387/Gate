@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-19T08:45:16+09:00",
- "generated_at_label": "2026-12-19 08:45 KST",
+ "generated_at": "2026-12-19T09:34:53+09:00",
+ "generated_at_label": "2026-12-19 09:34 KST",
  "sector_ceiling": 35.0,
  "sources": {
   "QQQ": "yahoo",
@@ -540,17 +540,17 @@
    "name": "달러원",
    "kind": "macro",
    "source": "yahoo",
-   "price": 1344.02,
+   "price": 1338.8,
    "prev_close": 1353.2,
-   "day_pct": -0.68,
+   "day_pct": -1.06,
    "last_trade_date": "2026-12-18",
    "high52": 1554.48,
    "low52": 1311.71,
-   "drawdown_pct": -13.54,
-   "ma20": 1330.597,
-   "ma200": 1426.6703,
-   "ma200_gap_pct": -5.79,
-   "rsi14": 57.3,
+   "drawdown_pct": -13.87,
+   "ma20": 1330.336,
+   "ma200": 1426.6442,
+   "ma200_gap_pct": -6.16,
+   "rsi14": 54.0,
    "spark": [
     1354.51,
     1359.5601,
@@ -611,11 +611,11 @@
     1323.24,
     1340.89,
     1353.2,
-    1344.02
+    1338.8
    ],
-   "chg60_pct": -1.71,
+   "chg60_pct": -2.09,
    "unit": "원",
-   "dev_pctile": 9.3,
+   "dev_pctile": 8.1,
    "dev_years": 4.4,
    "src_tried": [
     "stooq: stooq: 데이터 부족 (0건)"
@@ -1034,17 +1034,17 @@
    "name": "엔/달러",
    "kind": "macro",
    "source": "yahoo",
-   "price": 161.779,
+   "price": 161.496,
    "prev_close": 162.144,
-   "day_pct": -0.23,
+   "day_pct": -0.4,
    "last_trade_date": "2026-12-18",
    "high52": 163.864,
    "low52": 152.453,
-   "drawdown_pct": -1.27,
-   "ma20": 160.522,
-   "ma200": 159.263,
-   "ma200_gap_pct": 1.58,
-   "rsi14": 66.3,
+   "drawdown_pct": -1.45,
+   "ma20": 160.5079,
+   "ma200": 159.2616,
+   "ma200_gap_pct": 1.4,
+   "rsi14": 62.4,
    "spark": [
     157.463,
     157.361,
@@ -1105,9 +1105,9 @@
     161.762,
     161.793,
     162.144,
-    161.779
+    161.496
    ],
-   "chg60_pct": 1.87,
+   "chg60_pct": 1.69,
    "unit": "엔",
    "src_tried": [
     "stooq: stooq: 데이터 부족 (0건)"
