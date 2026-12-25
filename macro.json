@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-25T09:22:37+09:00",
+ "generated_at": "2026-12-25T10:23:53+09:00",
  "indicators": {
   "ust2": {
    "id": "DGS2",
@@ -138,10 +138,10 @@
    "id": "KRW=X",
    "label": "원/달러",
    "unit": "원",
-   "value": 1332.99,
+   "value": 1333.05,
    "asof": "data.json",
-   "chg_20d": -10.54,
-   "chg_60d": -27.62,
+   "chg_20d": -10.48,
+   "chg_60d": -27.48,
    "pctile_5y": null,
    "is_pct": false,
    "min_1y": 1311.71,
@@ -153,8 +153,8 @@
    "unit": "엔",
    "value": 161.93,
    "asof": "data.json",
-   "chg_20d": 2.65,
-   "chg_60d": 4.01,
+   "chg_20d": 2.64,
+   "chg_60d": 4.0,
    "pctile_5y": null,
    "is_pct": false,
    "min_1y": 152.453,
@@ -242,32 +242,16 @@
   }
  ],
  "changes": {
-  "moves": [
-   {
-    "k": "wti",
-    "label": "WTI 유가",
-    "from": 77.73,
-    "to": 86.64,
-    "delta": 8.91,
-    "unit": "$"
-   }
-  ],
-  "flips": [
-   {
-    "id": "fx",
-    "title": "연준 → 달러 → 원화 → 내 원화환산 수익률",
-    "from": "중립",
-    "to": "원화 강세 — 원화환산 수익률에 역풍"
-   }
-  ],
+  "moves": [],
+  "flips": [],
   "records": [],
   "streak": {
-   "policy": 9,
-   "curve": 2,
-   "capex": 3,
-   "oil": 29,
-   "japan": 67,
-   "fx": 1
+   "policy": 10,
+   "curve": 3,
+   "capex": 4,
+   "oil": 30,
+   "japan": 68,
+   "fx": 2
   }
  },
  "errors": []

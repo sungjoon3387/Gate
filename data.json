@@ -1,6 +1,6 @@
 {
- "generated_at": "2026-12-25T09:22:18+09:00",
- "generated_at_label": "2026-12-25 09:22 KST",
+ "generated_at": "2026-12-25T10:23:35+09:00",
+ "generated_at_label": "2026-12-25 10:23 KST",
  "sector_ceiling": 35.0,
  "sources": {
   "QQQ": "yahoo",
@@ -23,18 +23,19 @@
    "name": "QQQ",
    "kind": "position",
    "source": "yahoo",
-   "price": 680.84,
-   "prev_close": 677.26,
-   "day_pct": 0.53,
-   "last_trade_date": "2026-12-24",
+   "price": 677.26,
+   "prev_close": 669.19,
+   "day_pct": 1.21,
+   "last_trade_date": "2026-12-23",
    "high52": 759.66,
    "low52": 558.28,
-   "drawdown_pct": -10.38,
-   "ma20": 657.0285,
-   "ma200": 688.5527,
-   "ma200_gap_pct": -1.12,
-   "rsi14": 56.6,
+   "drawdown_pct": -10.85,
+   "ma20": 654.683,
+   "ma200": 688.1869,
+   "ma200_gap_pct": -1.59,
+   "rsi14": 55.5,
    "spark": [
+    739.77,
     742.03,
     749.58,
     756.2,
@@ -93,31 +94,30 @@
     677.9,
     677.99,
     669.19,
-    677.26,
-    680.84
+    677.26
    ],
-   "chg60_pct": -7.97,
+   "chg60_pct": -8.22,
    "bucket": "core",
    "ccy": "USD",
    "cal": {
     "years": 4.2,
     "median_dev": 9.5,
-    "current_dev": -1.1,
+    "current_dev": -1.6,
     "align": "역배열",
-    "ma60_gap": -0.7,
+    "ma60_gap": -1.3,
     "sell": {
      "thr": 12.1,
      "events": 11,
      "per_year": 2.6,
      "armed": true,
-     "days_since": 66
+     "days_since": 65
     },
     "buy": {
-     "thr": -5.6,
+     "thr": -5.7,
      "events": 4,
      "per_year": 1.0,
      "armed": false,
-     "days_since": 23
+     "days_since": 22
     },
     "pause": {
      "thr": 10.8
@@ -132,18 +132,19 @@
    "name": "JEPQ",
    "kind": "position",
    "source": "yahoo",
-   "price": 55.57,
-   "prev_close": 55.4,
-   "day_pct": 0.31,
-   "last_trade_date": "2026-12-24",
+   "price": 55.4,
+   "prev_close": 54.92,
+   "day_pct": 0.87,
+   "last_trade_date": "2026-12-23",
    "high52": 61.46,
    "low52": 50.84,
-   "drawdown_pct": -9.58,
-   "ma20": 53.959,
-   "ma200": 58.3448,
-   "ma200_gap_pct": -4.76,
-   "rsi14": 55.8,
+   "drawdown_pct": -9.86,
+   "ma20": 53.8165,
+   "ma200": 58.3554,
+   "ma200_gap_pct": -5.06,
+   "rsi14": 55.0,
    "spark": [
+    61.26,
     60.81,
     61.04,
     61.19,
@@ -202,31 +203,30 @@
     55.09,
     55.3,
     54.92,
-    55.4,
-    55.57
+    55.4
    ],
-   "chg60_pct": -9.29,
+   "chg60_pct": -9.45,
    "bucket": "exit",
    "ccy": "USD",
    "cal": {
     "years": 3.8,
     "median_dev": 3.6,
-    "current_dev": -4.8,
+    "current_dev": -5.1,
     "align": "역배열",
-    "ma60_gap": -1.6,
+    "ma60_gap": -2.0,
     "sell": {
      "thr": 6.0,
      "events": 9,
      "per_year": 2.3,
      "armed": true,
-     "days_since": 271
+     "days_since": 270
     },
     "buy": {
      "thr": -4.0,
      "events": 6,
      "per_year": 1.6,
      "armed": false,
-     "days_since": 37
+     "days_since": 36
     },
     "pause": {
      "thr": 4.8
@@ -241,18 +241,19 @@
    "name": "GE 버노바",
    "kind": "position",
    "source": "yahoo",
-   "price": 813.74,
-   "prev_close": 814.77,
-   "day_pct": -0.13,
-   "last_trade_date": "2026-12-24",
+   "price": 814.77,
+   "prev_close": 799.2,
+   "day_pct": 1.95,
+   "last_trade_date": "2026-12-23",
    "high52": 1174.86,
    "low52": 622.5,
-   "drawdown_pct": -30.74,
-   "ma20": 769.9415,
-   "ma200": 944.1802,
-   "ma200_gap_pct": -13.82,
-   "rsi14": 55.0,
+   "drawdown_pct": -30.65,
+   "ma20": 765.0045,
+   "ma200": 944.3497,
+   "ma200_gap_pct": -13.72,
+   "rsi14": 55.2,
    "spark": [
+    950.49,
     987.45,
     988.7,
     990.0,
@@ -311,34 +312,33 @@
     817.66,
     822.17,
     799.2,
-    814.77,
-    813.74
+    814.77
    ],
-   "chg60_pct": -14.39,
+   "chg60_pct": -15.35,
    "bucket": "sector",
    "ccy": "USD",
    "cal": {
     "years": 1.9,
-    "median_dev": 29.4,
-    "current_dev": -13.8,
+    "median_dev": 29.5,
+    "current_dev": -13.7,
     "align": "역배열",
-    "ma60_gap": -2.6,
+    "ma60_gap": -2.7,
     "sell": {
-     "thr": 43.4,
+     "thr": 42.8,
      "events": 5,
      "per_year": 2.6,
      "armed": true,
-     "days_since": 131
+     "days_since": 130
     },
     "buy": {
      "thr": -24.9,
      "events": 1,
      "per_year": 0.5,
      "armed": false,
-     "days_since": 23
+     "days_since": 22
     },
     "pause": {
-     "thr": 36.4
+     "thr": 36.1
     }
    },
    "src_tried": [
@@ -350,18 +350,19 @@
    "name": "Eaton",
    "kind": "position",
    "source": "yahoo",
-   "price": 335.28,
-   "prev_close": 335.89,
-   "day_pct": -0.18,
-   "last_trade_date": "2026-12-24",
+   "price": 335.89,
+   "prev_close": 329.44,
+   "day_pct": 1.96,
+   "last_trade_date": "2026-12-23",
    "high52": 459.96,
    "low52": 306.34,
-   "drawdown_pct": -27.11,
-   "ma20": 331.8215,
-   "ma200": 392.4126,
-   "ma200_gap_pct": -14.56,
-   "rsi14": 49.6,
+   "drawdown_pct": -26.97,
+   "ma20": 330.948,
+   "ma200": 392.5152,
+   "ma200_gap_pct": -14.43,
+   "rsi14": 49.8,
    "spark": [
+    429.71,
     437.28,
     436.11,
     432.6,
@@ -420,31 +421,30 @@
     335.34,
     337.04,
     329.44,
-    335.89,
-    335.28
+    335.89
    ],
-   "chg60_pct": -21.98,
+   "chg60_pct": -22.48,
    "bucket": "sector",
    "ccy": "USD",
    "cal": {
     "years": 4.2,
     "median_dev": 10.7,
-    "current_dev": -14.6,
+    "current_dev": -14.4,
     "align": "역배열",
-    "ma60_gap": -7.5,
+    "ma60_gap": -7.7,
     "sell": {
      "thr": 15.7,
      "events": 10,
      "per_year": 2.4,
      "armed": true,
-     "days_since": 101
+     "days_since": 100
     },
     "buy": {
-     "thr": -6.2,
+     "thr": -6.1,
      "events": 4,
      "per_year": 1.0,
      "armed": false,
-     "days_since": 44
+     "days_since": 43
     },
     "pause": {
      "thr": 13.2
@@ -540,17 +540,17 @@
    "name": "달러원",
    "kind": "macro",
    "source": "yahoo",
-   "price": 1332.99,
+   "price": 1333.05,
    "prev_close": 1336.25,
    "day_pct": -0.24,
    "last_trade_date": "2026-12-25",
    "high52": 1554.48,
    "low52": 1311.71,
-   "drawdown_pct": -14.25,
-   "ma20": 1328.586,
-   "ma200": 1422.6885,
+   "drawdown_pct": -14.24,
+   "ma20": 1328.589,
+   "ma200": 1422.6888,
    "ma200_gap_pct": -6.3,
-   "rsi14": 49.8,
+   "rsi14": 49.9,
    "spark": [
     1342.5601,
     1343.75,
@@ -611,9 +611,9 @@
     1331.51,
     1336.33,
     1336.25,
-    1332.99
+    1333.05
    ],
-   "chg60_pct": -2.03,
+   "chg60_pct": -2.02,
    "unit": "원",
    "dev_pctile": 7.7,
    "dev_years": 4.4,
@@ -1034,15 +1034,15 @@
    "name": "엔/달러",
    "kind": "macro",
    "source": "yahoo",
-   "price": 161.933,
+   "price": 161.925,
    "prev_close": 161.809,
-   "day_pct": 0.08,
+   "day_pct": 0.07,
    "last_trade_date": "2026-12-25",
    "high52": 163.864,
    "low52": 152.453,
    "drawdown_pct": -1.18,
-   "ma20": 161.1597,
-   "ma200": 159.3289,
+   "ma20": 161.1593,
+   "ma200": 159.3288,
    "ma200_gap_pct": 1.63,
    "rsi14": 65.7,
    "spark": [
@@ -1105,9 +1105,9 @@
     161.692,
     161.609,
     161.809,
-    161.933
+    161.925
    ],
-   "chg60_pct": 2.54,
+   "chg60_pct": 2.53,
    "unit": "엔",
    "src_tried": [
     "stooq: stooq: 데이터 부족 (0건)"
