@@ -1,5 +1,5 @@
 {
- "generated_at": "2026-12-26T09:15:06+09:00",
+ "generated_at": "2026-12-26T10:15:07+09:00",
  "indicators": {
   "ust2": {
    "id": "DGS2",
@@ -243,22 +243,15 @@
  ],
  "changes": {
   "moves": [],
-  "flips": [
-   {
-    "id": "fx",
-    "title": "연준 → 달러 → 원화 → 내 원화환산 수익률",
-    "from": "원화 강세 — 원화환산 수익률에 역풍",
-    "to": "중립"
-   }
-  ],
+  "flips": [],
   "records": [],
   "streak": {
-   "policy": 10,
-   "curve": 3,
-   "capex": 4,
-   "oil": 30,
-   "japan": 68,
-   "fx": 1
+   "policy": 11,
+   "curve": 4,
+   "capex": 5,
+   "oil": 31,
+   "japan": 69,
+   "fx": 2
   }
  },
  "errors": []
