@@ -1,6 +1,19 @@
 {
- "generated_at": "2026-12-30T10:53:47+09:00",
- "alerts": [],
+ "generated_at": "2026-12-31T10:08:36+09:00",
+ "alerts": [
+  {
+   "id": "dc-capex",
+   "syms": [
+    "ETN",
+    "GEV"
+   ],
+   "rule": "하이퍼스케일러가 데이터센터 투자 축소·연기를 공식화",
+   "title": "M7은 잊어라…월가, 내년 증시 주도주로 'AI 하이퍼스케일러' 지목 - 뉴시스",
+   "url": "https://news.google.com/rss/articles/CBMiYEFVX3lxTE9SYXNCcmxnLTlTYmY5NDFUNFV3ZkdXcmtnNTh1M18xQzI2ZFg5OGhmM1dueXVGaWVQNXFEaE8taEtrZmg4em05WWFuSW9DTjFYVlFfX2I2dXFVQnZrNmotdtIBeEFVX3lxTFBvTzVPRE9tdmpES0xBSzhaU0FVUWtoWkFmYzFyZWFXRjJGVFdBTHE5UTRkSEl0bnFkcTFESnF3c0Q1SElVN3YwWkltUDJ3WmtjWE1LTGRTTFA5QjRRdlZpQWVLVmFDYjZPc2FoSndjcWxBVWhNazFjOA?oc=5",
+   "date": "2026-12-27",
+   "source": "뉴시스"
+  }
+ ],
  "filings": [],
  "rules": [
   {
