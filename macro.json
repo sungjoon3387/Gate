@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-01T10:27:46+09:00",
+ "generated_at": "2027-01-01T10:55:54+09:00",
  "indicators": {
   "ust2": {
    "id": "DGS2",
@@ -242,16 +242,7 @@
   }
  ],
  "changes": {
-  "moves": [
-   {
-    "k": "copper",
-    "label": "구리",
-    "from": 5.49,
-    "to": 6.03,
-    "delta": 0.54,
-    "unit": ""
-   }
-  ],
+  "moves": [],
   "flips": [],
   "records": [
    {
@@ -262,12 +253,12 @@
    }
   ],
   "streak": {
-   "policy": 2,
-   "curve": 4,
-   "capex": 8,
-   "oil": 34,
-   "japan": 72,
-   "fx": 2
+   "policy": 3,
+   "curve": 5,
+   "capex": 9,
+   "oil": 35,
+   "japan": 73,
+   "fx": 3
   }
  },
  "errors": []
