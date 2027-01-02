@@ -1,5 +1,5 @@
 {
- "generated_at": "2027-01-02T10:18:57+09:00",
+ "generated_at": "2027-01-02T11:00:35+09:00",
  "indicators": {
   "ust2": {
    "id": "DGS2",
@@ -253,12 +253,12 @@
    }
   ],
   "streak": {
-   "policy": 3,
-   "curve": 5,
-   "capex": 9,
-   "oil": 35,
-   "japan": 73,
-   "fx": 3
+   "policy": 4,
+   "curve": 6,
+   "capex": 10,
+   "oil": 36,
+   "japan": 74,
+   "fx": 4
   }
  },
  "errors": []
